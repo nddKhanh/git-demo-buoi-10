@@ -7,7 +7,6 @@ Chương trình quản lý sinh viên nhỏ, chạy trên console. Code Java ch�
 | `main` | Bản ổn định |
 | `develop` | Nơi tích hợp chức năng, **bắt đầu làm bài từ đây** |
 | `feature/menu-dong-nghiep` | Đồng nghiệp cũng viết menu, dùng để tạo conflict ở bài 2 |
-| `feature/gioi-thieu-a`, `feature/gioi-thieu-b` | Giảng viên demo conflict |
 
 ## Chuẩn bị
 
