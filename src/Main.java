@@ -11,8 +11,24 @@ public class Main {
     }
 
     public static void showMenu() {
-        // TODO: In menu, đọc lựa chọn và gọi các method có sẵn bên dưới.
-        // Lặp lại cho đến khi người dùng chọn 0.
+        int choice;
+        do {
+            System.out.println("=== QUẢN LÝ SINH VIÊN ===");
+            System.out.println("1. Xem danh sách");
+            System.out.println("2. Thêm sinh viên");
+            System.out.println("3. Sửa sinh viên");
+            System.out.println("4. Xóa sinh viên");
+            System.out.println("0. Thoát");
+            choice = readInt("Chọn: ");
+            switch (choice) {
+                case 1 -> printStudents();
+                case 2 -> addStudent();
+                case 3 -> updateStudent();
+                case 4 -> deleteStudent();
+                case 0 -> System.out.println("Tạm biệt!");
+                default -> System.out.println("Lựa chọn không hợp lệ.");
+            }
+        } while (choice != 0);
     }
 
     // ===== CÁC METHOD CÓ SẴN, CHỈ CẦN GỌI =====
