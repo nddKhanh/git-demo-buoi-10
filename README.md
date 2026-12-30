@@ -17,17 +17,18 @@ Dữ liệu được lưu trong bộ nhớ và mất khi tắt chương trình.
 
 ## Cách chạy
 
-Mở project bằng IntelliJ IDEA và chạy `src/Main.java`, hoặc dùng lệnh:
-
-```bash
-java src/Main.java
-```
+Mở project bằng IntelliJ IDEA và chạy `src/Main.java`. Nếu IntelliJ không nhận code, bấm chuột phải vào thư mục `src`, chọn **Mark Directory as → Sources Root**.
 
 ## Cấu trúc
 
 ```text
 ├── docs/
-│   └── gioi-thieu.txt    Giới thiệu chương trình
+│   └── gioi-thieu.txt        Giới thiệu chương trình
 └── src/
-    └── Main.java         Mã nguồn chính
+    ├── Main.java             Menu và các chức năng
+    ├── model/
+    │   └── Student.java      Thông tin một sinh viên
+    └── util/
+        ├── InputUtil.java    Đọc dữ liệu từ bàn phím
+        └── StudentUtil.java  Tìm sinh viên trong danh sách
 ```
